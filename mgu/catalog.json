@@ -1,0 +1,128 @@
+{
+  "schema": 2,
+  "components": [
+    {
+      "id": "bavaria_service",
+      "kind": "app",
+      "version": "0.4.2",
+      "artifact": {
+        "name": "bavaria_service@0.4.2.tgz",
+        "url": "bavaria_service@0.4.2.tgz",
+        "size": 1448492,
+        "sha256": "67e4e220a9887043262544d855ba5fb1f232903dc648a8e781ae0db534701510"
+      },
+      "icon": "bavaria_service.png",
+      "iconSha256": "de6d8aa2939fe2bb951db163e8823532b3e34e4b4ac5a2327ea0ad748bbeec9d",
+      "title": "Bavaria Tuning",
+      "description": "Appointments, vehicle status and service information in iDrive 7. Appointments require an internet connection and a linked Bavaria account.",
+      "author": "Bavaria Tuning",
+      "mguHmi": [
+        "ID7"
+      ],
+      "optional": true,
+      "uninstallable": true,
+      "texts": {
+        "de": {
+          "title": "Bavaria Tuning",
+          "description": "Termine, Fahrzeugstatus und Servicebedarf direkt in iDrive 7. Für Termine sind Internet und die Kopplung mit dem Bavaria-Konto erforderlich."
+        },
+        "en": {
+          "title": "Bavaria Tuning",
+          "description": "Appointments, vehicle status and service information in iDrive 7. Appointments require an internet connection and a linked Bavaria account."
+        },
+        "pl": {
+          "title": "Bavaria Tuning",
+          "description": "Wizyty, stan samochodu i informacje serwisowe w iDrive 7. Obsługa wizyt wymaga internetu i połączenia z kontem Bavaria."
+        },
+        "ru": {
+          "title": "Bavaria Tuning",
+          "description": "Запись, состояние автомобиля и сервисная информация в iDrive 7. Для записи нужны интернет и привязка аккаунта Bavaria."
+        }
+      }
+    },
+    {
+      "id": "bavaria_ar_view",
+      "kind": "app",
+      "version": "1.1.2",
+      "artifact": {
+        "name": "bavaria_ar_view@1.1.2.tgz",
+        "url": "bavaria_ar_view@1.1.2.tgz",
+        "size": 504961,
+        "sha256": "b14a65e4219e06138e6f776125061cbeebce772c105d64cf33422881c038fda5"
+      },
+      "requires": {
+        "cluster-render": "0.11.0",
+        "bavaria-ar-camera": "0.7.2"
+      },
+      "icon": "bavaria_ar_view.png",
+      "iconSha256": "86780f106abf4e4262c0a59ea8b6ba9550a2e1b6225689b7f435815395cddbde",
+      "title": "Bavaria AR View (Beta)",
+      "description": "Parked only, in P with the engine off. Front camera and turn cues in the instrument cluster map view. The cues are not calibrated to the road. Requires Turn View 0.11.1 and Cluster Renderer 0.11.0. Switch off other camera apps.",
+      "author": "Bavaria Tuning",
+      "mguHmi": [
+        "ID7"
+      ],
+      "optional": true,
+      "uninstallable": true,
+      "texts": {
+        "de": {
+          "title": "Bavaria AR View (Beta)",
+          "description": "Nur im Stand mit Fahrstufe P und ausgeschaltetem Motor. Frontkamera und Abbiegehinweise in der Kartenansicht des Tachos. Die Hinweise sind nicht auf die Fahrbahn kalibriert. Benötigt Turn View 0.11.1 und Cluster Renderer 0.11.0. Andere Kamera-Apps ausschalten."
+        },
+        "en": {
+          "title": "Bavaria AR View (Beta)",
+          "description": "Parked only, in P with the engine off. Front camera and turn cues in the instrument cluster map view. The cues are not calibrated to the road. Requires Turn View 0.11.1 and Cluster Renderer 0.11.0. Switch off other camera apps."
+        },
+        "pl": {
+          "title": "Bavaria AR View (Beta)",
+          "description": "Wyłącznie na postoju, w pozycji P z wyłączonym silnikiem. Przednia kamera i wskazówki na mapie zegarów. Strzałki nie są skalibrowane z jezdnią. Wymaga Turn View 0.11.1 i Cluster Renderer 0.11.0. Wyłącz inne aplikacje kamery."
+        },
+        "ru": {
+          "title": "Bavaria AR View (Beta)",
+          "description": "Только на стоянке, селектор в P, двигатель выключен. Передняя камера и подсказки на карте приборной панели. Стрелки не привязаны к дороге. Требуются Turn View 0.11.1 и Cluster Renderer 0.11.0. Закройте другие приложения камеры."
+        }
+      }
+    },
+    {
+      "id": "bavaria-ar-camera",
+      "kind": "tool",
+      "version": "0.7.2",
+      "artifact": {
+        "name": "bavaria-ar-camera@0.7.2.tgz",
+        "url": "bavaria-ar-camera@0.7.2.tgz",
+        "size": 934338,
+        "sha256": "e2cbbf422c878a10fbecc29d93e89336b4f529bd77e5ca6af35e8261b5fe3903"
+      },
+      "requires": {
+        "iteriodev-turnview": "0.11.1",
+        "cluster-render": "0.11.0"
+      },
+      "title": "Bavaria AR View · Camera (Beta)",
+      "description": "Camera component installed with the parked-only Bavaria AR View beta.",
+      "author": "Bavaria Tuning",
+      "mguHmi": [
+        "ID7"
+      ],
+      "optional": true,
+      "uninstallable": true,
+      "texts": {
+        "de": {
+          "title": "Bavaria AR View · Camera (Beta)",
+          "description": "Kamerabaustein für die Stand-Beta. Wird mit Bavaria AR View installiert."
+        },
+        "en": {
+          "title": "Bavaria AR View · Camera (Beta)",
+          "description": "Camera component installed with the parked-only Bavaria AR View beta."
+        },
+        "pl": {
+          "title": "Bavaria AR View · Camera (Beta)",
+          "description": "Moduł kamery instalowany razem z wersją beta Bavaria AR View do używania na postoju."
+        },
+        "ru": {
+          "title": "Bavaria AR View · Camera (Beta)",
+          "description": "Компонент камеры устанавливается вместе с тестовой версией Bavaria AR View для стоянки."
+        }
+      }
+    }
+  ]
+}
